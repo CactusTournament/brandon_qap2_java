@@ -1,0 +1,21 @@
+# Compiled Java class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.iml
+
+# OS generated files (Windows)
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
